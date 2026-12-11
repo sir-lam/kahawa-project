@@ -17,5 +17,14 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      // StoreContext.jsx exports the provider plus its useStore hook
+      'react-refresh/only-export-components': ['error', { allowExportNames: ['useStore'] }],
+    },
+  },
+  {
+    // Vitest globals (describe, it, expect, vi…) enabled by `globals: true` in vite.config.js
+    files: ['src/test/**/*.{js,jsx}'],
+    languageOptions: { globals: { ...globals.browser, ...globals.vitest } },
   },
 ])

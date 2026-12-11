@@ -1,0 +1,93 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Kahawa Collective",
+      "description": "Single-origin Kenyan coffee, roasted in Nairobi and shipped countrywide.",
+      "phone_number": "+254 700 123 456",
+      "email": "orders@kahawacollective.co.ke"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Kirinyaga AA",
+      "origin": "Kirinyaga",
+      "roast": "Light",
+      "description": "Bright blackcurrant acidity with a clean, tea-like finish.",
+      "price": 1450,
+      "stock": 42,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Nyeri Peaberry",
+      "origin": "Nyeri",
+      "roast": "Medium",
+      "description": "Round body, notes of grapefruit and brown sugar.",
+      "price": 1650,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Kiambu House Blend",
+      "origin": "Kiambu",
+      "roast": "Medium",
+      "description": "Everyday blend with milk chocolate and toasted nuts.",
+      "price": 1100,
+      "stock": 65,
+      "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Mt. Elgon Espresso",
+      "origin": "Bungoma",
+      "roast": "Dark",
+      "description": "Heavy body, dark cocoa and molasses. Built for espresso.",
+      "price": 1300,
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Murang'a SL28",
+      "origin": "Murang'a",
+      "roast": "Light",
+      "description": "Juicy red fruit and hibiscus from the SL28 varietal.",
+      "price": 1800,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Embu Natural",
+      "origin": "Embu",
+      "roast": "Medium",
+      "description": "Sun-dried lot with ripe berry and dark honey sweetness.",
+      "price": 1550,
+      "stock": 24,
+      "image": ""
+    },
+    {
+      "id": 7,
+      "name": "Kericho Decaf",
+      "origin": "Kericho",
+      "roast": "Medium",
+      "description": "Swiss-water decaf, caramel and soft citrus.",
+      "price": 1250,
+      "stock": 12,
+      "image": ""
+    },
+    {
+      "id": 8,
+      "name": "Machakos Morning",
+      "origin": "Machakos",
+      "roast": "Dark",
+      "description": "Bold breakfast roast with toffee and toasted almond.",
+      "price": 1050,
+      "stock": 3,
+      "image": ""
+    }
+  ]
+}
